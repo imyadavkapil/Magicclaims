@@ -1,0 +1,27 @@
+{
+    "candidates": [
+        {
+            "content": {
+                "parts": [
+                    {
+                        "text": "```json\n[\n  {\n    \"part\": \"bumper\",\n    \"area\": \"front\",\n    \"damage_type\": \"smashed\",\n    \"severity\": \"severe\",\n    \"confidence_score\": 0.99,\n    \"description\": \"Front bumper is completely destroyed and missing large sections, exposing the underlying frame and components.\"\n  },\n  {\n    \"part\": \"hood\",\n    \"area\": \"front\",\n    \"damage_type\": \"crumpled\",\n    \"severity\": \"severe\",\n    \"confidence_score\": 0.98,\n    \"description\": \"The hood is severely crumpled, bent upwards, and significantly misaligned from a major frontal impact.\"\n  },\n  {\n    \"part\": \"fender\",\n    \"area\": \"front-passenger-side\",\n    \"damage_type\": \"crumpled\",\n    \"severity\": \"severe\",\n    \"confidence_score\": 0.97,\n    \"description\": \"Front passenger-side fender is heavily crumpled and pushed back towards the door.\"\n  },\n  {\n    \"part\": \"headlight\",\n    \"area\": \"front-passenger-side\",\n    \"damage_type\": \"missing\",\n    \"severity\": \"severe\",\n    \"confidence_score\": 0.96,\n    \"description\": \"The entire front passenger-side headlight assembly is missing and the housing area is destroyed.\"\n  },\n  {\n    \"part\": \"fender\",\n    \"area\": \"front-driver-side\",\n    \"damage_type\": \"dent\",\n    \"severity\": \"moderate\",\n    \"confidence_score\": 0.92,\n    \"description\": \"Front driver-side fender is dented and misaligned with the hood and door.\"\n  },\n  {\n    \"part\": \"door\",\n    \"area\": \"front-driver-side\",\n    \"damage_type\": \"dent\",\n    \"severity\": \"moderate\",\n    \"confidence_score\": 0.88,\n    \"description\": \"A noticeable dent is present on the front driver-side door, near the fender seam.\"\n  },\n  {\n    \"part\": \"radiator_support\",\n    \"area\": \"front\",\n    \"damage_type\": \"smashed\",\n    \"severity\": \"severe\",\n    \"confidence_score\": 0.95,\n    \"description\": \"The front core support structure, including the radiator and associated components, is exposed and heavily damaged.\"\n  }\n]\n```"
+                    }
+                ],
+                "role": "model"
+            },
+            "finish_reason": 1,
+            "index": 0,
+            "safety_ratings": [],
+            "token_count": 0,
+            "grounding_attributions": [],
+            "avg_logprobs": 0.0
+        }
+    ],
+    "usage_metadata": {
+        "prompt_token_count": 323,
+        "candidates_token_count": 571,
+        "total_token_count": 2278,
+        "cached_content_token_count": 0
+    },
+    "model_version": "gemini-2.5-pro"
+}
