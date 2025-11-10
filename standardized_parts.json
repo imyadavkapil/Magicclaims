@@ -7,7 +7,7 @@
     "confidence_score": 0.99,
     "description": "Front bumper is completely destroyed and missing large sections, exposing the underlying frame and components.",
     "input_part": "bumper",
-    "matched_standard_part": "bumper bumper cover clip",
+    "matched_standard_part": "bumper bumper cover clip ",
     "match_confidence": 0.85
   },
   {
@@ -19,7 +19,7 @@
     "description": "The hood is severely crumpled, bent upwards, and significantly misaligned from a major frontal impact.",
     "input_part": "hood",
     "matched_standard_part": "cowl seal to hood sedan, with hybrid.",
-    "match_confidence": 0.9
+    "match_confidence": 0.95
   },
   {
     "part": "fender",
@@ -30,7 +30,7 @@
     "description": "Front passenger-side fender is heavily crumpled and pushed back towards the door.",
     "input_part": "fender",
     "matched_standard_part": "inner structure fender liner clip ",
-    "match_confidence": 0.85
+    "match_confidence": 0.8
   },
   {
     "part": "headlight",
@@ -40,7 +40,7 @@
     "confidence_score": 0.96,
     "description": "The entire front passenger-side headlight assembly is missing and the housing area is destroyed.",
     "input_part": "headlight",
-    "matched_standard_part": null,
+    "matched_standard_part": "liftgate camera hatchback,.",
     "match_confidence": 0.0
   },
   {
@@ -51,8 +51,8 @@
     "confidence_score": 0.92,
     "description": "Front driver-side fender is dented and misaligned with the hood and door.",
     "input_part": "fender",
-    "matched_standard_part": null,
-    "match_confidence": 0.0
+    "matched_standard_part": "inner structure fender liner clip ",
+    "match_confidence": 0.9
   },
   {
     "part": "door",
@@ -62,8 +62,8 @@
     "confidence_score": 0.88,
     "description": "A noticeable dent is present on the front driver-side door, near the fender seam.",
     "input_part": "door",
-    "matched_standard_part": null,
-    "match_confidence": 0.0
+    "matched_standard_part": "front door lock assembly ",
+    "match_confidence": 0.5
   },
   {
     "part": "radiator_support",
@@ -73,7 +73,7 @@
     "confidence_score": 0.95,
     "description": "The front core support structure, including the radiator and associated components, is exposed and heavily damaged.",
     "input_part": "radiator_support",
-    "matched_standard_part": null,
-    "match_confidence": 0.0
+    "matched_standard_part": "radiator support radiator support us built. 2.0l.",
+    "match_confidence": 0.95
   }
 ]

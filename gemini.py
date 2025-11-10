@@ -3,7 +3,8 @@ import json
 from datetime import datetime
 
 # Configure API key
-genai.configure(api_key="AIzaSyBOZSTpfwi0D9W1D93rCCBRDphX-BouDeo")
+genai.configure(GEMINI_API_KEY) # Replace with your actual API key take it from environment variable
+
 
 # Use the correct model name
 model = genai.GenerativeModel("gemini-2.5-pro")
